@@ -1,0 +1,18 @@
+{
+    "name": "RadTadDev.SceneTransactions.Editor",
+    "rootNamespace": "RadTadDev.SceneTransactions.Editor",
+    "references": [
+        "RadTadDev.SceneTransactions"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/RadTadDev/cs-style.git",
+  "ref": null,
+  "commit": "526640dcf0fbce863f5d3f38609fe2844970cc0b",
+  "files": [
+    ".editorconfig",
+    ".gitattributes",
+    ".github/workflows/style.yml",
+    ".vscode/extensions.json",
+    "Directory.Build.props",
+    "Directory.Build.targets",
+    "ci/DocCheck/DocCheck.csproj",
+    "ci/DocCheck/Program.cs",
+    "ci/StyleCheck/StyleCheck.csproj",
+    "ci/annotate.sh"
+  ]
+}
