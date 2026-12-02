@@ -71,7 +71,7 @@ namespace RadTadDev.SceneTransactions
 
         private async Task LoadAndInstallAsync(CancellationToken appCloseToken)
         {
-            var tasks = _scenes.Select(s => _driver.UnloadAsync(s, appCloseToken)).ToList();
+            var tasks = _scenes.Select(s => _driver.LoadAsync(s, appCloseToken)).ToList();
             var all = Task.WhenAll(tasks);
 
             try
