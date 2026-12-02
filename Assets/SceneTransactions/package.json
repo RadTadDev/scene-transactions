@@ -1,16 +1,18 @@
 {
-  "name": "com.radtaddev.scenetransactions",
-  "version": "0.1.0",
-  "displayName": "Scene Transactions",
-  "description": "",
-  "unity": "6000.6",
-  "author": {
+    "name": "com.radtaddev.scenetransactions",
+    "version": "0.1.0",
+    "displayName": "Scene Transactions",
+    "description": "",
+    "unity": "6000.6",
+    "author": {
     "name": "RadTadDev",
     "url": "https://github.com/RadTadDev"
-  },
-  "documentationUrl": "https://github.com/RadTadDev/scene-transactions#readme",
-  "changelogUrl": "https://github.com/RadTadDev/scene-transactions/blob/main/Assets/SceneTransactions/CHANGELOG.md",
-  "licensesUrl": "https://github.com/RadTadDev/scene-transactions/blob/main/Assets/SceneTransactions/LICENSE.md",
-  "dependencies": {},
-  "license": "MIT"
+    },
+    "documentationUrl": "https://github.com/RadTadDev/scene-transactions#readme",
+    "changelogUrl": "https://github.com/RadTadDev/scene-transactions/blob/main/Assets/SceneTransactions/CHANGELOG.md",
+    "licensesUrl": "https://github.com/RadTadDev/scene-transactions/blob/main/Assets/SceneTransactions/LICENSE.md",
+    "dependencies": {
+        "com.radtaddev.logger": "https://github.com/RadTadDev/logger.git?path=/Assets/Logger"
+    },
+    "license": "MIT"
 }

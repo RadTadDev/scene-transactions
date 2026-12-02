@@ -1,15 +1,13 @@
 {
-    "name": "RadTadDev.SceneTransactions.Editor.Tests",
-    "rootNamespace": "RadTadDev.SceneTransactions.Editor.Tests",
+    "name": "RadTadDev.SceneTransactions.Tests.Mocks",
+    "rootNamespace": "RadTadDev.SceneTransactions.Tests",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
         "RadTadDev.SceneTransactions",
-        "RadTadDev.SceneTransactions.Editor"
+        "RadTadDev.Logger"
     ],
-    "includePlatforms": [
-        "Editor"
-    ],
+    "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": true,

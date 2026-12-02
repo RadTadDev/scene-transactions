@@ -1,0 +1,26 @@
+{
+    "name": "RadTadDev.SceneTransactions.Tests.Editor",
+    "rootNamespace": "RadTadDev.SceneTransactions.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "RadTadDev.Logger",
+        "RadTadDev.SceneTransactions",
+        "RadTadDev.SceneTransactions.Tests.Mocks"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

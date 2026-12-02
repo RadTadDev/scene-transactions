@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e953602e381d40c291f699656d5dd3cd, type: 3}
+  m_Name: SceneMap
+  m_EditorClassIdentifier: RadTadDev.SceneTransactions.Tests::RadTadDev.SceneTransactions.Tests.SceneMap
+  One:
+    _sceneGuid: 229cbcf617cc22d49b68f549ae81064d
+    _sceneName: Test1
+  Two:
+    _sceneGuid: fba5ca70faa343e4c9e74f530baf957f
+    _sceneName: Test2
+  Three:
+    _sceneGuid: 71eb1417b139e6d47824480397b311da
+    _sceneName: Test3
+  Four:
+    _sceneGuid: 1854fce378f57894395ab5b1d935e7c8
+    _sceneName: Test4
+  Five:
+    _sceneGuid: cccb6808a031e9946994399bcd4a638e
+    _sceneName: Test5

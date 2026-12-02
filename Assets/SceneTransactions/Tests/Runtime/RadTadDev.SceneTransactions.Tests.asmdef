@@ -4,7 +4,9 @@
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "RadTadDev.SceneTransactions"
+        "RadTadDev.SceneTransactions",
+        "RadTadDev.Logger",
+        "RadTadDev.SceneTransactions.Tests.Mocks"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
